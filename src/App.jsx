@@ -1,13 +1,5 @@
 import { useState, useEffect } from "react";
-import { createClient } from "@supabase/supabase-js";
-
-// ──────────────────────────────────────────────
-// Supabase クライアント
-// ──────────────────────────────────────────────
-const supabase = createClient(
-  import.meta.env.VITE_SUPABASE_URL,
-  import.meta.env.VITE_SUPABASE_KEY
-);
+import { supabase } from "./supabaseClient";
 
 // ──────────────────────────────────────────────
 // 定数・初期データ
